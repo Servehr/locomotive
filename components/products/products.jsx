@@ -154,7 +154,7 @@ export default function Products({ firstSetOfProduct })
                                       className="flag-tag success"
                                       style={{ backgroundColor: '#27973f' }}
                                     >
-                                      {product?.condition?.name}
+                                      {product?.condition }
                                     </li>
                                   </ul>
                                   <div className="year flag-tag">{product?.year}</div>
@@ -181,7 +181,7 @@ export default function Products({ firstSetOfProduct })
                                     <Image
                                       className="lazyload object-fit-cover position-absolute top-50 start-50 translate-middle pe-none"
                                       alt="image"
-                                      src={`${USAGE_PATH.WATER_MARK}${product?.watermark}`}
+                                      src={`${USAGE_PATH.WATER_MARK}${product?.water_mark}`}
                                       width={38}
                                       height={38}
                                       style={{ width: '115px', zIndex: 1 }}
@@ -226,15 +226,16 @@ export default function Products({ firstSetOfProduct })
                                     {/* <span>{product.km.toLocaleString()} kms</span> */}
                                     {/* { (product?.mileage != '0km') && product?.mileage } */}
                                     {/* { product?.mileage/1000 } */}
-                                    { kilometer(product?.mileage/1000) }
+                                    {/* { kilometer(product?.mileage/1000) } */}
+                                    { product?.mileage }
                                   </div>
                                   <div className="icons flex-three">
                                     <i className="icon-autodeal-diesel" />
-                                    <span>{product?.fuel?.name}</span>
+                                    <span>{ product?.fuel?.name ? product?.fuel?.name : product?.fuel }</span>
                                   </div>
                                   <div className="icons flex-three">
                                     <i className="icon-autodeal-automatic" />
-                                    <span>{product?.transmission?.name}</span>
+                                    <span>{product?.transmission }</span>
                                   </div>
                                 </div>
                                 <div className="money fs-18 fw-6 lh-4"
@@ -264,7 +265,7 @@ export default function Products({ firstSetOfProduct })
                                       // style={{ color: '#f34343' }} 2b58da
                                       style={{ color: '#f34343' }}
                                     >
-                                      {`${(product?.lga?.name === "Not specified" ? product?.lga : product?.lga?.name  )}`}
+                                      {`${(product?.lga ? product?.lga : product?.lga?.name  )}`}
                                     </span>
                                   </div>
                                 </div> 
