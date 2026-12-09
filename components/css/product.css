@@ -1,0 +1,21 @@
+.around:hover {
+   border: 2px solid #c2b9b9; 
+   box-shadow: 0 8px 20px rgba(110, 94, 94, 0.2);
+}
+.icon_hover:hover {
+   border-top: 4px solid #06742a;
+   border-bottom: 4px solid #06742a;
+   font-size: 30px;
+}
+
+.tableRow:hover {
+   border: 2px solid #c2b9b9; 
+   box-shadow: 0 8px 20px rgba(110, 94, 94, 0.2);
+   background-color: #a2a4ca;
+   cursor: pointer;
+}
+.icon_hover:hover {
+   border-top: 4px solid #06742a;
+   border-bottom: 4px solid #06742a;
+   font-size: 30px;
+}

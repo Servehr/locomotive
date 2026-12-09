@@ -1,0 +1,28 @@
+.adminLink 
+{
+  color: white;
+  font-weight: bold;
+  font-size: '18px';
+}
+
+.adminLink:hover 
+{
+  color: #c1eb4e;
+  font-weight: bold;
+  font-size: '18px';
+}
+.nav-link {
+  color: #fff;
+}
+
+.open-space
+{
+  color: #fff;
+  font-weight: bold
+}
+
+.open-space:hover 
+{
+  color: #c1eb4e;
+  font-weight: bold
+}

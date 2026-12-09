@@ -1,0 +1,13 @@
+.rent {
+   background-color: #3f30c7;
+}
+.rent:hover {
+   background-color: black;
+}
+
+.buy {
+   background-color: #0eaf16;
+}
+.buy:hover {
+   background-color: black;
+}

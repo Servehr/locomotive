@@ -1,0 +1,31 @@
+@forward './component/';
+@forward './abstracts/';
+@forward  './style.scss';
+@forward  './responsive.scss';
+
+
+input::placeholder,
+textarea::placeholder {
+  color: #d4d3d2 !important; /* Replace with your color */
+  opacity: 1; /* Bootstrap defaults to reduced opacity, override if needed */
+}
+
+.cursor-pointer {
+  cursor: pointer !important;
+}
+
+/* Custom utility class using Bootstrap's primary color variable */
+.bg-hover-primary:hover {
+  background-color: #f3f1ef !important;
+  border-radius: 10%;
+  border: 2px solid #5c442c;
+}
+
+.searchList li {
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+
+.typein {
+  border-color: #bd1313;
+}

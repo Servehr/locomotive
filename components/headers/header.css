@@ -1,0 +1,157 @@
+.mobileLogin:hover {
+  color: black;
+  font-weight: bold;
+}
+
+.mobileRegister:hover {
+  color: black;
+  font-weight: bold;
+}
+
+.mobileLinks:hover {
+  color: #1bc3c9;
+  font-weight: bold;
+}
+
+.top-header-bg {
+  background-image: url('/HeaderBackgroundWhitePhone.jpg');
+  height: auto;
+}
+
+.price-title {
+   font-size: 14px;
+}
+
+.mobile-post-ad {
+  color: #270c9e;
+  padding: 5px 5px 5px 5px;
+  font-size: 12px;
+  background-color: #fdfdfd;
+}
+
+.mobile-post-ad:hover {
+  color: #ffffff;
+  padding: 4px;
+  font-size: 12px;
+  /* background-color: #0e8122; */
+  background-color: #da260e;
+}
+
+.mobile-login {
+   color: '#fff'
+}
+
+.mobile-login:hover {
+   color: '#f1e20c'
+}
+
+@media (min-width: 576px)
+{
+  .top-header-bg {
+    background-image: url('/HeaderBackgroundWhite.jpg');
+    height: auto;
+  }
+  .price-title {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 768px)
+{
+   .top-header-bg {
+     background-image: url('/HeaderBackgroundWhite.jpg');
+     height: auto;
+   }
+  .price-title {
+    font-size: 14px;
+  }
+}
+
+@media (min-width: 992px)
+{
+   .top-header-bg {
+      background-image: url('/HeaderBackgroundWhite.jpg');
+      height: auto;
+   }
+  .price-title {
+    font-size: 16px;
+  }
+}
+
+@media (min-width: 1200px)
+{
+   .top-header-bg {
+     background-image: url('/HeaderBackgroundWhite.jpg');
+     height: auto;
+   }
+   .price-title {
+     font-size: 16px;
+   }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.home-text {
+  
+}
+
+.home-text:hover {
+  color: #c1eb4e;
+}
+
+.current {
+  color: #2914e7;
+}
+
+.open-space
+{
+  color: #fff;
+  font-weight: bold
+}
+
+.open-space:hover 
+{
+  color: #c1eb4e;
+  font-weight: bold
+}
+
+@media (min-width: 576px)
+{
+  .admin-header {
+     background-color: #ffffff;
+     /* background-color: #00a758; */
+  }
+}
+
+@media (min-width: 768px)
+{
+  .admin-header {
+     background-color: #0d6efd;
+  }
+}
+
+@media (min-width: 992px)
+{
+  .admin-header {
+     background-color: #0d6efd;
+  }
+}
+
+@media (min-width: 1200px)
+{
+  .admin-header {
+     background-color: #0d6efd;
+  }
+}

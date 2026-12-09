@@ -1,0 +1,33 @@
+.form-label {
+  margin-bottom: 0px;
+  font-size: 12px;
+  color: #917272;
+  font-weight: bold;
+}
+
+.registerLink {
+  background-color: #020c91;
+  color: #fff;
+  font-size: 12px;
+}
+
+.registerLink:hover {
+  padding: 2px 6px;
+  background-color: #030852;
+  border-radius: 4px 9px;
+  color: #fff;
+  font-size: 11px;
+}
+
+.registerLoginLink {
+  color: #000000;
+  font-size: 12px;
+}
+
+.registerLoginLink:hover {
+  padding: 2px 6px;
+  background-color: #108306;
+  border-radius: 4px 9px;
+  color: #fff;
+  font-size: 11px;
+}

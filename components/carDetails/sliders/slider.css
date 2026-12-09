@@ -1,0 +1,12 @@
+.swiper {
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.swiper-slide div img {
+  display: block;
+  width: 100%;       /* Forces image to fit slide width */
+  max-width: 100%;   /* Prevents exceeding container */
+  height: auto;      /* Maintains aspect ratio (or use fixed height + object-fit) */
+}

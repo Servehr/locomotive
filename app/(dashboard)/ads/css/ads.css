@@ -1,0 +1,19 @@
+/* Forces the container to be at least 800px wide, triggering the X-scrollbar on smaller screens */
+.min-w-table {
+  min-width: 800px;
+}
+
+/* Fixed/proportional column widths so rows align cleanly like a table */
+.col-img { width: 80px; flex-shrink: 0; }
+.col-name { width: 280px; flex-grow: 1; padding-right: 15px; }
+.col-sku { width: 130px; flex-shrink: 0; }
+.col-stock { width: 130px; flex-shrink: 0; }
+.col-price { width: 100px; flex-shrink: 0; }
+.col-action { width: 140px; flex-shrink: 0; }
+
+.img-author {
+       margin-right: 13px;
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+}

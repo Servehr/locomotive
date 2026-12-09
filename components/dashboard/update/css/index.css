@@ -1,0 +1,23 @@
+/* Enable hover functionality on desktop screens */
+@media (min-width: 768px) {
+  /* Show main dropdown on hover */
+  .dropdown:hover > .dropdown-menu {
+    display: block;
+    margin-top: 0; /* Prevents a gap that breaks hover */
+  }
+
+  /* Show nested submenu to the right on hover */
+  .dropend:hover > .dropdown-menu {
+    display: block;
+    position: absolute;
+    top: 0;
+    left: 100%;
+    margin-left: 0;
+  }
+}
+
+/* Optional: Keep submenu parent highlighted while hovering inside submenu */
+.dropend:hover > .dropdown-item {
+  background-color: var(--bs-dropdown-link-hover-bg);
+  color: var(--bs-dropdown-link-hover-color);
+}

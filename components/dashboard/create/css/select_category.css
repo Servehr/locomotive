@@ -1,0 +1,9 @@
+.line {
+  transition: background-color 0.2s ease-in-out, color 0.2s ease-in-out;
+  cursor: pointer;
+}
+
+.line:hover {
+  background-color: #0fa83d; /* Bootstrap primary blue */
+  color: #fff;
+}

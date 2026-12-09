@@ -1,0 +1,30 @@
+import "../public/assets/scss/app.scss";
+
+export const metadata = {
+  metadataBase: new URL('https://eu2.contabostorage.com'),
+  title:     
+    "Login || AutoDeal - Car Dealer, Rental & Listing React Nextjs Template",
+    description: "AutoDeal - Car Dealer, Rental & Listing React Nextjs Template"  
+}
+
+
+export default function RootLayout({ children }) {
+
+  return (
+    <html lang="en" suppressHydrationWarning>
+      <head>
+        <link
+          href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+
+      <body 
+        className="body " 
+        style={{ transition: "0s" }}
+      >
+        {children}
+      </body>
+    </html>
+  );
+}

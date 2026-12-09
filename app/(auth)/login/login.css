@@ -1,0 +1,57 @@
+/* Add a custom caret indicator onto the input box */
+.custom-select-container {
+  position: relative;
+}
+
+.custom-select-container::after {
+  content: "";
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: 5px solid transparent;
+  border-top-color: #6c757d;
+}
+
+/* Ensure the input cursor looks like a pointer since it's readonly */
+#selectInput {
+  cursor: none;
+}
+
+
+.rotate-icon {
+  transition: transform 0.3s ease-in-out; /* Controls speed and smoothness */
+}
+
+/* Rotated state applied via JavaScript */
+.rotate-icon.is-rotated {
+  transform: rotate(180deg); /* Adjust degrees as needed (90deg, 360deg, etc.) */
+}
+
+.hoverLogin {
+  background-color: #025f24
+}
+
+.hoverLogin:hover {
+  background-color: #034d13
+}
+.register {
+  color: yellow;
+}
+.register:hover {
+  padding: 2px 4px;
+  background-color: white;
+  border-radius: 4px 9px;
+  color: black;
+  font-size: 11px;
+}
+.forgetPasswordInRegister {
+  color: #020c91;
+}
+.forgetPasswordInRegister:hover {
+  padding: 2px 6px;
+  background-color: white;
+  border-radius: 4px 9px;
+  color: black;
+  font-size: 11px;
+}
