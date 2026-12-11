@@ -25,7 +25,7 @@ export default function page()
         Products
       </div>
 
-      <Enlisting user={cookie.value} />
+      <Enlisting user={cookie?.value} />
 
     </>
   );

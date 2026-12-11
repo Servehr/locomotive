@@ -18,7 +18,7 @@ export default function page() {
   return (
     <>
       
-      <MyProfile user={cookie.value} />
+      <MyProfile user={cookie?.value} />
 
     </>
   );

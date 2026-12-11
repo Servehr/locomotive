@@ -16,7 +16,7 @@ export default function page({ params }) {
 
   return (
     <>
-       <UserProductDetail user={cookie.value} product={params.product} />
+       <UserProductDetail user={cookie?.value} product={params.product} />
     </>
   );
 }

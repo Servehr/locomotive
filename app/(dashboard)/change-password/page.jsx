@@ -12,13 +12,13 @@ export default function page() {
   
   const cookieStore = cookies()
   const cookie = cookieStore.get('autohubmachinery')
-  console.log(cookie.value)
+  console.log(cookie?.value)
 
 
   return (
     <>
       
-      <ChangePass user={cookie.value} />
+      <ChangePass user={cookie?.value} />
 
     </>
   );

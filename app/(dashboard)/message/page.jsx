@@ -20,7 +20,7 @@ export default function page() {
   return (
     <>
       
-      <InboxMail user={cookie.value} />
+      <InboxMail user={cookie?.value} />
 
     </>
   );
