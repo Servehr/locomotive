@@ -25,7 +25,7 @@ export default function page()
         Products
       </div> */}
 
-      <Catalogue user={cookie.value} />
+      <Catalogue user={cookie?.value} />
 
     </>
   );

@@ -19,7 +19,7 @@ export default function page() {
   return (
     <>
       
-      <DashBoard user={cookie.value} />
+      <DashBoard user={cookie?.value} />
 
     </>
   );

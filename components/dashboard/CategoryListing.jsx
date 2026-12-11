@@ -10,6 +10,6 @@ export default async function CategoryListing()
   const cookie = cookieStore.get('autohubmachinery')
    
   
-  return <ListingCategories cookie={cookie.value} />   
+  return <ListingCategories cookie={cookie?.value} />   
   
 }

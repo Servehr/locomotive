@@ -13,7 +13,7 @@ export async function logout()
   await axios.post(`${process.env.URL}/api/auth/logout`, {}, { 
     headers: { 
      'Content-Type': 'application/json',
-     'Authorization': `Bearer ${cookie.value}`,
+     'Authorization': `Bearer ${cookie?.value}`,
     } 
   }).then(() => {
      operation = true

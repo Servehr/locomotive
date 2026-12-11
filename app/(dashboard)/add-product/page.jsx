@@ -27,7 +27,7 @@ export default function page()
         Products
       </div>
 
-      <AddListing user={cookie.value} />
+      <AddListing user={cookie?.value} />
 
     </>
   );
