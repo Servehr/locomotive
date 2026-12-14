@@ -8,7 +8,7 @@ import { cookies } from "next/headers";
 
 export const metadata = {
   title:
-    "Create Product || AutoDeal - Car Dealer, Rental & Listing React Nextjs Template",
+    "Add Product || AutoDeal - Car Dealer, Rental & Listing React Nextjs Template",
   description: "AutoDeal - Car Dealer, Rental & Listing React Nextjs Template",
 };
 

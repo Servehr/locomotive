@@ -9,6 +9,7 @@ import { cars } from "@/data/cars";
 import Pagination2 from "../common/Pagination2";
 import { useQuery } from "@tanstack/react-query";
 import { ClipLoader } from "react-spinners";
+import { redirect } from "next/navigation";
 
 
  
@@ -24,8 +25,14 @@ const Dashboard = async (user) =>
      }
    });
 
-   if (!result.ok) {
-     throw new Error(`HTTP error! status: ${result.status}`);
+   if (!result.ok) 
+   {
+      //  throw new Error(`HTTP error! status: ${result.status}`);
+     const res = await result.json()
+     if(res.status === 401 || res.status === 500)
+     {
+       redirect('/login')
+     }
    }
    const product = await result.json()
    return product;     

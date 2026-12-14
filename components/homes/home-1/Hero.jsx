@@ -4,6 +4,8 @@ import { slides } from "@/data/heroSlides";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, EffectFade, Navigation, Pagination } from "swiper/modules";
 import Image from "next/image";
+import './hero.css'
+
 
 export default function Hero() {
   const swiperOptions = {
@@ -21,6 +23,13 @@ export default function Hero() {
       nextEl: ".snbn7",
       prevEl: ".snbp7",
     },
+    coverflowEffect: {
+      rotate: 50,
+      stretch: 0,
+      depth: 100,
+      modifier: 1,
+      slideShadows: false, // <-- Add this to remove the black overlay
+    }
   };
 
   return (
@@ -35,7 +44,7 @@ export default function Hero() {
             <div className="slider-item border-2 border-red-600">
               <div className="img-slider">
                 <Image
-                  className="img-item lazyload"
+                  className="img-item"
                   alt=""
                   src={elm.imgSrc}
                   width={3840}

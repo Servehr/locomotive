@@ -27,11 +27,16 @@ const ProductImages = async (productId, user) =>
     }
   });
 
-  if (!result.ok) {
-    throw new Error(`HTTP error! status: ${result.status}`);
+  if (!result.ok) 
+  {
+    const res = await result.json()
+    if(res.status === 401 || res.status === 500)
+    {
+      redirect('/login')
+    }
+    // throw new Error(`HTTP error! status: ${result.status}`);
   }
   const productImages = await result.json()
-  console.log(productImages)
   return productImages;
 }   
 

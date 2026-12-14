@@ -54,7 +54,11 @@ export const AddProductImage = ({ onClick, imageModal, productId, user })  =>
       if(!response.ok) 
       {
         //  throw new Error(`HTTP error! status: ${response.status}`);
-        console.log(response)
+        const res = await result.json()
+        if(res.status === 401 || res.status === 500)
+        {
+          redirect('/login')
+        }
       }
 
       if(response?.status === 200)

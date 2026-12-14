@@ -9,7 +9,7 @@ import UpdateListing from "@/components/dashboard/update/update-list";
 
 export const metadata = {
   title:
-    "Create Product || AutoDeal - Car Dealer, Rental & Listing React Nextjs Template",
+    "Update Product || AutoDeal - Car Dealer, Rental & Listing React Nextjs Template",
   description: "AutoDeal - Car Dealer, Rental & Listing React Nextjs Template",
 };
 

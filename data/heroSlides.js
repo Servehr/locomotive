@@ -1,6 +1,6 @@
 export const slides = [
-  { imgSrc: "/assets/images/slider/benz.jpg" },
-  { imgSrc: "/assets/images/slider/toyota.jpg" },
+  { imgSrc: "/assets/images/slider/honda-2.jpg" },
+  { imgSrc: "/assets/images/slider/honda-1.jpg" },
 ];
 
   // { imgSrc: "/assets/images/slider/purple.jpg" },

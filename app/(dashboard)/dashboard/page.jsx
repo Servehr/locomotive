@@ -4,6 +4,7 @@ import Header4 from "@/components/headers/Header4";
 import "/public/assets/scss/app.scss";
 import React from "react";
 import { cookies } from "next/headers";
+import { redirect } from "next/navigation";
 
 export const metadata = {
   title:
@@ -14,7 +15,6 @@ export default function page() {
   
   const cookieStore = cookies()
   const cookie = cookieStore.get('autohubmachinery')
-
 
   return (
     <>

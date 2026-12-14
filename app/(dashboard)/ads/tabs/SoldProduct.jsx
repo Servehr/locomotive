@@ -30,9 +30,15 @@ const DraftedProducts = async (currentPage, perPage, user) =>
         'Authorization': `Bearer ${user}`
       }
     });
-
-    if (!result.ok) {
-      throw new Error(`HTTP error! status: ${result.status}`);
+  
+    if (!result.ok) 
+    {
+      //  throw new Error(`HTTP error! status: ${result.status}`);
+      const res = await result.json()
+      if(res.status === 401 || res.status === 500)
+      {
+        redirect('/login')
+      }
     }
     const product = await result.json()
     return product;     

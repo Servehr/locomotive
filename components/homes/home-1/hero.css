@@ -1,0 +1,8 @@
+.swiper-slide::before,
+.swiper-slide::after,
+.swiper-container::before, 
+.swiper-container::after {
+  display: none !important;
+  background: none !important;
+  content: none !important;
+}

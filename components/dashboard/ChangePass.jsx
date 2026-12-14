@@ -67,14 +67,12 @@ export default function ChangePass({ user })
 
         if (!result.ok) 
         {           
-          if(result?.status === 403)
+          setIsLoading(false)
+          if(result?.status === 401 || result?.status === 500)
           {
-            const response = await result.json()
-            toast.error(response?.message)
-            setValidationMessage(response?.message)
+            redirect('/login')
           }
           // throw new Error(`HTTP error! status: ${result.status}`);
-          setIsLoading(false)
           return false
         }
         

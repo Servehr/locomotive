@@ -7,7 +7,7 @@ import { ClipLoader } from "react-spinners";
 import { BASE_URL } from "@/constant/Path";
 import { useEffect, useState } from "react";
 import { getCookieAction } from "@/actions/cookie";
-import { useRouter } from "next/navigation";
+import { redirect, useRouter } from "next/navigation";
 import { useStore } from "@/state/store";
 
 
@@ -16,7 +16,7 @@ const retrieveCategories = async (token) =>
   let endPoint = `advert/categories`
   const ApiUrl = `${BASE_URL}${endPoint}`
   
-  const response = await fetch(ApiUrl, {
+  const result = await fetch(ApiUrl, {
     method: 'GET',
     headers: {      
       'Authorization': `Bearer ${token}`, 
@@ -24,8 +24,16 @@ const retrieveCategories = async (token) =>
     },
   });
   
-  if (!response.ok) throw new Error('Network response was not ok');
-  return response.json();
+  if (!result.ok) 
+  {
+    //  throw new Error(`HTTP error! status: ${result.status}`);
+    const res = await result.json()
+    if(res.status === 401 || res.status === 500)
+    {
+      redirect('/login')
+    }
+  }
+  return await response.json();
 };
 
 
