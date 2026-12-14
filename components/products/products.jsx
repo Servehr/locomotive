@@ -154,7 +154,7 @@ export default function Products({ firstSetOfProduct })
                                       className="flag-tag success"
                                       style={{ backgroundColor: '#27973f' }}
                                     >
-                                      {product?.condition?.name ? product?.condition?.name : product?.name}
+                                      {product?.condition?.name ? product?.condition?.name : product?.condition}
                                     </li>
                                   </ul>
                                   <div className="year flag-tag">{product?.year}</div>
@@ -181,7 +181,7 @@ export default function Products({ firstSetOfProduct })
                                     <Image
                                       className="lazyload object-fit-cover position-absolute top-50 start-50 translate-middle pe-none"
                                       alt="image"
-                                      src={`${USAGE_PATH.WATER_MARK}${product?.watermark}`}
+                                      src={`${USAGE_PATH.WATER_MARK}${product?.water_mark}`}
                                       width={38}
                                       height={38}
                                       style={{ width: '85px', zIndex: 1 }}
@@ -226,7 +226,8 @@ export default function Products({ firstSetOfProduct })
                                     {/* <span>{product.km.toLocaleString()} kms</span> */}
                                     {/* { (product?.mileage != '0km') && product?.mileage } */}
                                     {/* { product?.mileage/1000 } */}
-                                    { kilometer(product?.mileage/1000) }
+                                    {/* { kilometer(product?.mileage/1000) } */}
+                                    { product?.mileage }
                                   </div>
                                   <div className="icons flex-three">
                                     <i className="icon-autodeal-diesel" />
