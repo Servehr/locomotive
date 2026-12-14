@@ -1,5 +1,4 @@
 import { NextResponse } from 'next/server';
-const Url = 'http://127.0.0.1:8888';
 
 
 export async function POST(request) 
@@ -7,8 +6,7 @@ export async function POST(request)
   try 
   {
     const { userData, urlPath } = await request.json();
-    const connect = `http://127.0.0.1:8888${urlPath}`
-    console.log(connect)
+    const connect = `${process.env.URL}${urlPath}`
 
     const res = await fetch(connect, 
     {

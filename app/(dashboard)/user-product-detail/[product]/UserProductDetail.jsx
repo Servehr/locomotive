@@ -26,20 +26,8 @@ export default function UserProductDetail({ user, product })
 {  
   const router = useRouter()
 
-  console.log(user)
-  console.log(product)
-
   const { data, isLoading, refetch, isRefetching } = useQuery({ queryKey: [`get-user-product-detail`, product], queryFn: () => UseProductDetail(product)})
 
-  if(!isLoading)
-  {
-    console.log(data)
-  }
-  // <CarDetails4 
-  //   carItem={data?.data?.product} 
-  //   recommend={data?.data?.featured} 
-  //   specification={data?.data?.specification_details} 
-  // />
 
   return (
     <>

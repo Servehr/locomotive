@@ -31,7 +31,7 @@ export function Logout({ onClick, logOutOnly = true })
    return (
     <>
       { 
-        logOutOnly &&
+        userInfo.getFirstname() &&
         <li 
           className="flex w-100"
           onClick={
@@ -51,32 +51,35 @@ export function Logout({ onClick, logOutOnly = true })
           </a>
         </li>
       }
-      <li 
-        className="flex-col colorText w-100"         
-        onClick={
-         () => {
-           logSessionOut()
-         }
-        }
-      >
-        <a
-          data-bs-toggle="modal"
-          data-bs-target="#popup_bid2" 
-          style={{ fontSize: '14px' }}
-          className='w-100 flex-col justify-content-center align-items-center'
+      {
+        userInfo.getFirstname() &&
+        <li 
+          className="flex-col colorText w-100"         
+          onClick={
+          () => {
+            logSessionOut()
+          }
+          }
         >
-        <span 
-          className='flex text-align-center fw-bold'
-          style={{ fontSize: '14px' }}
-        >
-          { userInfo.firstname }
-        </span>
-        <div className='flex justify-content-left'>
-          <MdLogout size={20} className='colorText'/> 
-          <span style={{ fontSize: '14px' }}>Logout</span>
-        </div>
-        </a>
-      </li>
+          <a
+            data-bs-toggle="modal"
+            data-bs-target="#popup_bid2" 
+            style={{ fontSize: '14px' }}
+            className='w-100 flex-col justify-content-center align-items-center'
+          >
+          <span 
+            className='flex text-align-center fw-bold'
+            style={{ fontSize: '14px' }}
+          >
+            { userInfo.firstname }
+          </span>
+          <div className='flex justify-content-left'>
+            <MdLogout size={20} className='colorText'/> 
+            <span style={{ fontSize: '14px' }}>Logout</span>
+          </div>
+          </a>
+        </li>
+      }
     </> 
    )
    

@@ -56,14 +56,10 @@ export const EditSlideModal = ({onClick, openAdvertSlider, data, user})  =>
           },
           body: JSON.stringify({ id: data?.id, name: data?.name, slide: data?.slide, status: data?.status }),
         });
-        if(!result.ok) 
-        {
-          throw new Error(`HTTP error! status: ${result.status}`);
-        }
 
         if (!result.ok) 
         {           
-          if(result?.status === 403)
+          if(result?.status === 401 || result?.status === 500)
           {
             const slideResponse = await result.json()
             toast.error(slideResponse?.message)

@@ -38,6 +38,11 @@ export const DeleteProductModal = ({onClick, openDeleteProduct, imageProductUrl=
       if (!result.ok) 
       {           
         const resp = await result.json()
+        if(resp.status === 401 || resp.status === 500)
+        {
+          redirect('/login')
+        }
+
         if(resp?.status === 400)
         {
           toast.error(resp?.message)

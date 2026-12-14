@@ -1,6 +1,4 @@
 import { NextResponse } from 'next/server';
-const Url = process.env.URL || 'http://localhost:8000';
-
 
 export async function POST(request) 
 {
@@ -8,7 +6,7 @@ export async function POST(request)
   {
     const { email, password } = await request.json();
 
-    const res = await fetch(`${Url}/api/auth/login`, 
+    const res = await fetch(`${process.env.URL}/api/auth/login`, 
     {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },

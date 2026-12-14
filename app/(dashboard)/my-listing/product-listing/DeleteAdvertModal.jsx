@@ -35,6 +35,12 @@ export const DeleteAdvertModal = ({onClick, openDeleteProduct, product, user})  
 
       if (!result.ok) 
       {           
+        const res = await result.json()
+        if(res.status === 401 || res.status === 500)
+        {
+          redirect('/login')
+        }
+
         const resp = await result.json()
         if(resp?.status === 400)
         {

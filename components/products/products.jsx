@@ -154,7 +154,7 @@ export default function Products({ firstSetOfProduct })
                                       className="flag-tag success"
                                       style={{ backgroundColor: '#27973f' }}
                                     >
-                                      {product?.condition?.name}
+                                      {product?.condition?.name ? product?.condition?.name : product?.name}
                                     </li>
                                   </ul>
                                   <div className="year flag-tag">{product?.year}</div>
@@ -184,7 +184,7 @@ export default function Products({ firstSetOfProduct })
                                       src={`${USAGE_PATH.WATER_MARK}${product?.watermark}`}
                                       width={38}
                                       height={38}
-                                      style={{ width: '115px', zIndex: 1 }}
+                                      style={{ width: '85px', zIndex: 1 }}
                                     />
                                   {/* </div> */}
                                 </div>
@@ -230,11 +230,11 @@ export default function Products({ firstSetOfProduct })
                                   </div>
                                   <div className="icons flex-three">
                                     <i className="icon-autodeal-diesel" />
-                                    <span>{product?.fuel?.name}</span>
+                                    <span>{product?.fuel?.name ? product?.fule?.name : product?.fuel}</span>
                                   </div>
                                   <div className="icons flex-three">
                                     <i className="icon-autodeal-automatic" />
-                                    <span>{product?.transmission?.name}</span>
+                                    <span>{product?.transmission?.name ? product?.transmission?.name : product?.transmission }</span>
                                   </div>
                                 </div>
                                 <div className="money fs-18 fw-6 lh-4"
@@ -264,7 +264,9 @@ export default function Products({ firstSetOfProduct })
                                       // style={{ color: '#f34343' }} 2b58da
                                       style={{ color: '#f34343' }}
                                     >
-                                      {`${(product?.lga?.name === "Not specified" ? product?.lga : product?.lga?.name  )}`}
+                                      {/* {`${(product?.lga?.name === "Not specified" ? product?.lga : product?.lga?.name  )}`} */}
+                                      {/* { product?.lga } */}
+                                      {`${(product?.lga?.name ? product?.lga?.name : product?.lga )}`}
                                     </span>
                                   </div>
                                 </div> 
@@ -277,7 +279,7 @@ export default function Products({ firstSetOfProduct })
                                     <Image
                                       className="lazyload"
                                       alt="image"
-                                      src={`${product?.user?.passport}`}
+                                      src={`${product?.passport}`}
                                       width={57}
                                       height={57}
                                     />
@@ -286,7 +288,7 @@ export default function Products({ firstSetOfProduct })
                                     </span>
                                   </div>
                                   <Link
-                                    href={`/listing-detail-v1/${product?.id}`}
+                                    href={`/product-detail/${product?.slug}`}
                                     className="view-car"
                                     style={{ fontSize: '12px' }}
                                   >

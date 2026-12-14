@@ -12,8 +12,6 @@ export default function page() {
   
   const cookieStore = cookies()
   const cookie = cookieStore.get('autohubmachinery')
-  console.log(cookie?.value)
-
 
   return (
     <>

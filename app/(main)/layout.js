@@ -41,7 +41,7 @@ export default function RootLayout({ children })
               <div 
                 className="-fixed"
               >
-                <Header1 user={cookie?.name} />
+                <Header1 user={cookie?.value} />
               </div>
 
               {children}

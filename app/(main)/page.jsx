@@ -241,7 +241,7 @@ export default function Home()
                     <Image
                       className="img-item lazyload"
                       alt=""
-                      src={`/assets/images/car-bannerr.png`}
+                      src={`/assets/images/Buy-Car-Sell-Car.jpg`}
                       width={3840}
                       height={1720}
                     />

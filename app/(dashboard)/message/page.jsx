@@ -11,7 +11,8 @@ export const metadata = {
     "Messages || AutoDeal - Car Dealer, Rental & Listing",
   description: "AutoDeal - Car Dealer, Rental & Listing",
 };
-export default function page() {
+export default function page() 
+{
   
   const cookieStore = cookies()
   const cookie = cookieStore.get('autohubmachinery')

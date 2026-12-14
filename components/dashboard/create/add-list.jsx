@@ -255,7 +255,7 @@ export default function AddListing({ user })
         console.log(datas)
         const checkFields = allFields()
         if(checkFields === 'valid')
-        {console.log("Yes")
+        {
             const data = {
                 country: Number(advertState.getCountry()), state: Number(advertState.getStates()),  lga: Number(advertState.getLGA()), category: Number(advertState.getCategory()),
                 others: advertState.getOthers(), manufacturer: Number(advertState.getManufacturer()), model: Number(advertState.getModel()), trim: Number(advertState.getTrim()),
@@ -277,8 +277,14 @@ export default function AddListing({ user })
             });
 
             // Check if the response status is 200-299
-            if (!response.ok) {
-              throw new Error(`HTTP error! status: ${response.status}`);
+            if (!result.ok) 
+            {
+              // throw new Error(`HTTP error! status: ${result.status}`);
+              const res = await result.json()
+              if(res.status === 401 || res.status === 500)
+              {
+                redirect('/login')
+              }         
             }
 
             if(response?.status === 200)
@@ -536,8 +542,14 @@ export default function AddListing({ user })
       });
 
       // Check if the response status is 200-299
-      if (!result.ok) {
-        throw new Error(`HTTP error! status: ${result.status}`);
+      if (!result.ok) 
+      {
+        // throw new Error(`HTTP error! status: ${result.status}`);
+        const res = await result.json()
+        if(res.status === 401 || res.status === 500)
+        {
+          redirect('/login')
+        }         
       }
 
       const response = await result.json();
@@ -561,8 +573,14 @@ export default function AddListing({ user })
       });
 
       // Check if the response status is 200-299
-      if (!result.ok) {
-        throw new Error(`HTTP error! status: ${result.status}`);
+      if (!result.ok) 
+      {
+        // throw new Error(`HTTP error! status: ${result.status}`);
+        const res = await result.json()
+        if(res.status === 401 || res.status === 500)
+        {
+          redirect('/login')
+        }         
       }
 
       const response = await result.json();
@@ -586,8 +604,14 @@ export default function AddListing({ user })
       });
 
       // Check if the response status is 200-299
-      if (!result.ok) {
-        throw new Error(`HTTP error! status: ${result.status}`);
+      if (!result.ok) 
+      {
+        // throw new Error(`HTTP error! status: ${result.status}`);
+        const res = await result.json()
+        if(res.status === 401 || res.status === 500)
+        {
+          redirect('/login')
+        }         
       }
 
       const response = await result.json();
@@ -611,8 +635,14 @@ export default function AddListing({ user })
       });
 
       // Check if the response status is 200-299
-      if (!result.ok) {
-        throw new Error(`HTTP error! status: ${result.status}`);
+      if (!result.ok) 
+      {
+        // throw new Error(`HTTP error! status: ${result.status}`);
+        const res = await result.json()
+        if(res.status === 401 || res.status === 500)
+        {
+          redirect('/login')
+        }         
       }
 
       const response = await result.json();
@@ -635,8 +665,14 @@ export default function AddListing({ user })
         }
       });
 
-      if (!result.ok) {
-        throw new Error(`HTTP error! status: ${result.status}`);
+      if (!result.ok) 
+      {
+        // throw new Error(`HTTP error! status: ${result.status}`);
+        const res = await result.json()
+        if(res.status === 401 || res.status === 500)
+        {
+          redirect('/login')
+        }         
       }
 
       const response = await result.json();
@@ -659,8 +695,14 @@ export default function AddListing({ user })
         }
       });
 
-      if (!result.ok) {
-        throw new Error(`HTTP error! status: ${result.status}`);
+      if (!result.ok) 
+      {
+        // throw new Error(`HTTP error! status: ${result.status}`);
+        const res = await result.json()
+        if(res.status === 401 || res.status === 500)
+        {
+          redirect('/login')
+        }         
       }
 
       const response = await result.json();
