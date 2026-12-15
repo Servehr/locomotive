@@ -6,8 +6,13 @@ loadEnvConfig(process.cwd());
 
 
 // /** @type {import('next').NextConfig} */
-// const nextConfig = 
-// {
+// const nextConfig = {
+//   experimental: {
+//     staleTimes: {
+//       dynamic: 0,
+//       static: 0,
+//     },
+//   },
 //    reactStrictMode: false,
 //    eslint: {
 //          ignoreDuringBuilds: true,
@@ -37,6 +42,12 @@ loadEnvConfig(process.cwd());
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+  experimental: {
+    staleTimes: {
+      dynamic: 0,
+      static: 0,
+    },
+  },
   reactStrictMode: false,
   eslint: {
         ignoreDuringBuilds: true,

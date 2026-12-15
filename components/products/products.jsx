@@ -25,7 +25,8 @@ const getAllProducs = async (currentPage) =>
 
   return await fetch(`${ApiUrl}`, 
   {
-    next: { revalidate: 60 }, // Revalidate every 60 seconds
+    // next: { revalidate: 60 }, // Revalidate every 60 seconds
+    cache: 'no-store'
   }).then((res) => res.json());
 }
 
