@@ -76,6 +76,7 @@ export default function Products({ firstSetOfProduct })
     getPreviousPageParam: (firstPage) => firstPage?.prevCursor,
     retry: 1,
     refetchOnWindowFocus: true,
+    refetchOnMount: true,
     staleTime: 0 //1000*60*5
   })
 
