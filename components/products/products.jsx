@@ -15,10 +15,14 @@ import { ClipLoader } from "react-spinners";
 import './product.css'
 import WishList from "../WishList";
 import { USAGE_PATH } from "@/constant/Path";
+import { unstable_noStore as noStore } from 'next/cache';
 
+
+// export const dynamic = "force-dynamic";
 
 const getAllProducs = async (currentPage) => 
 {
+  noStore();
   const perPage = 20
   let ApiUrl = `${process.env.URL}/api/active/${currentPage}/${perPage}`
   //   return await fetch(ApiUrl).then((res) => res.json())  
