@@ -149,13 +149,13 @@ export default function Products({ firstSetOfProduct })
                               className="box-car-list onHover around cursor-pointer"
                             >  
                               <div className="image-group relative">
-                                <div className="top flex-two">
+                                <div className="top flex-two" style={{ flexDirection: "row" }}>
                                   {/* <i
                                     className="icon-autodeal-favorite fs-18 whishList" 
                                     style={{ zIndex: 99999999 }}
                                   /> */}
 
-                                  <ul className="d-flex gap-8">
+                                  <ul className="d-flex gap-5 gap-md-8">
                                     <li 
                                       className="flag-tag success"
                                       style={{ backgroundColor: '#27973f' }}
@@ -282,7 +282,9 @@ export default function Products({ firstSetOfProduct })
                                   className="days-box flex justify-space align-center"
                                   style={{ paddingTop: '1px' }}
                                 >
-                                  <div className="img-author">
+                                  <div 
+                                    className="img-author bottom-0 left-5"
+                                  >
                                     <Image
                                       className="lazyload"
                                       alt="image"
@@ -296,7 +298,7 @@ export default function Products({ firstSetOfProduct })
                                   </div>
                                   <Link
                                     href={`/product-detail/${product?.slug}`}
-                                    className="view-car"
+                                    className="view-car  bottom-0 right-5"
                                     style={{ fontSize: '12px' }}
                                   >
                                     See Details
